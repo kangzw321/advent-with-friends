@@ -159,3 +159,13 @@ export function Closing({ id, title, line, action, className }: { id?: string; t
     </Section>
   );
 }
+
+export type HeaderGroup = { label: ReactNode; links: ReactNode };
+export function Header({ brand, links, group, actions, menuLabel = "Menu", className }: { brand: ReactNode; links?: ReactNode; group?: HeaderGroup; actions?: ReactNode; menuLabel?: string; className?: string }) {
+  const all = Children.toArray(links);
+  return <><LayoutStyles /><header className={join("ss-header", className)} data-chrome="site"><div className="ss-container ss-header-row">{brand}<nav className="ss-header-nav">{all}{group ? <details className="ss-header-group"><summary>{group.label}</summary><div className="ss-header-drop">{group.links}</div></details> : null}</nav><div className="ss-header-actions">{actions}{all.length || group ? <details className="ss-header-menu"><summary aria-label={menuLabel}><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.8"><path d="M3 6h14M3 10h14M3 14h14" /></svg></summary><nav className="ss-header-drawer" aria-label={menuLabel}>{all}{group?.links}</nav></details> : null}</div></div></header></>;
+}
+
+export function Footer({ children, smallprint, className }: { children: ReactNode; smallprint?: ReactNode; className?: string }) {
+  return <><LayoutStyles /><footer className={join("ss-footer", className)} data-chrome="site"><div className="ss-container"><div className="ss-footer-columns">{children}</div>{smallprint ? <div className="ss-footer-small">{smallprint}</div> : null}</div></footer></>;
+}

@@ -1,2 +1,24 @@
-import {SiteHeader,SiteFooter} from "@/components/site/SiteChrome";import {Section,Points} from "@/components/Layout";import {ContactForm} from "./ContactForm";import content from "@/content/contact.json";import {uiStringsFor} from "@/lib/ui-strings";
-export default function ContactPage(){return <><SiteHeader path="/contact/"/><main id="main"><div className="page-intro light-section"><div className="opening"><h1>{content.h1}</h1><p className="lede">{content.heroText}</p><div className="contact-layout"><div><h2>Write to the calendar team</h2><p>Include the code and door number if your question is about a calendar. Never send the manage password.</p><a className="text-link" href="mailto:support@adventwithfriends.org">support@adventwithfriends.org</a></div><ContactForm strings={uiStringsFor("en")}/></div></div></div><div className="light-section">{content.sections.map(section=><Section key={section.id} id={section.id} title={section.title}><p>{section.body}</p>{section.items?<Points items={section.items.map(text=>({text}))}/>:null}</Section>)}<Section id="contact-faq" title="Before you send"><dl className="faq-list">{content.faq.map(item=><details key={item.title}><summary>{item.title}</summary><p>{item.answer}</p></details>)}</dl><div className="closing-actions"><a className="button" href="/#create">Create my calendar link</a></div></Section></div></main><SiteFooter/></>}
+import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
+import { Container, Section } from "@/components/Layout";
+import { ContactForm } from "./ContactForm";
+import { renderCopy } from "./CopyText";
+import { SectionBody } from "./PageParts";
+import rawContent from "@/content/contact.json";
+import type { ContentDocument } from "@/lib/content";
+import { uiStringsFor } from "@/lib/ui-strings";
+import { siteConfig as config } from "@/lib/site-config";
+
+const content = rawContent as unknown as ContentDocument;
+
+export default function ContactPage() {
+  const strings = uiStringsFor(content.locale);
+  return <>
+    <SiteHeader config={config} />
+    <main id="main-content">
+      <div className="page-opening"><Container><h1>{content.h1}</h1><p className="lead">{renderCopy(content.heroText)}</p></Container></div>
+      <Container><ContactForm s={strings} /></Container>
+      {content.sections.map((section, index) => <Section key={section.id} id={section.id} title={section.title} band={index % 2 === 1}><SectionBody section={section} /></Section>)}
+    </main>
+    <SiteFooter config={config} />
+  </>;
+}

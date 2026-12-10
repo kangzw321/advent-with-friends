@@ -72,6 +72,9 @@ export type PageContent = {
   h1: string;
   heroText: string;
   ctas: PageCta[];
+  closingTitle?: string;
+  closingBody?: string;
+  closingCta?: PageCta;
   sections: PageSection[];
   faq?: { question: string; answer: string }[];
   schema?: Record<string, unknown>;
@@ -304,4 +307,31 @@ export function frozenCopyCitations(content: PageContent, ownHost?: string): Fro
 
 export function buildSiteConfig(config: SiteConfig): string {
   return JSON.stringify(config, null, 2);
+}
+
+/** Native advent pages use the frozen copy's compact table and list shape. */
+export type ContentSection = {
+  id: string;
+  title: string;
+  body: string;
+  lead?: string;
+  items?: { title: string; body: string }[];
+  steps?: { title: string; body: string }[];
+  image?: { src: string; alt: string; caption?: string; width?: number; height?: number };
+  table?: PageTable;
+};
+export type ContentDocument = {
+  locale?: string;
+  h1: string;
+  heroText: string;
+  ctas: { label: string; href: string }[];
+  sections: ContentSection[];
+  faq?: { question: string; answer: string }[];
+  closingTitle?: string;
+  closingBody?: string;
+  closingCta?: { label: string; href: string };
+};
+
+export function contentFor<T extends ContentDocument>(content: Record<string, T>, key: keyof typeof content): T {
+  return content[key];
 }

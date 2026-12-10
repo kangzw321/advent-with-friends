@@ -2,7 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { Header, Footer } from "@/components/Layout";
-import defaultConfig from "@/lib/site-config.json";
+import { siteConfig as defaultConfig } from "@/lib/site-config";
 import type { SiteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 
@@ -23,6 +23,6 @@ export function SiteHeader({ config = defaultConfig, currentPath }: { config?: S
 
 export function SiteFooter({ config = defaultConfig }: { config?: SiteConfig }) {
   return <Footer className="site-footer" smallprint={<><span>{config.footerNote}</span><span>© {new Date().getFullYear()} Advent with Friends</span></>}>
-    {config.footerGroups.map((group) => <div key={group.title}><h2>{group.title}</h2>{group.links.map((link) => <a key={link.href} href={link.href}>{link.label}</a>)}</div>)}
+    {(config.footerGroups || []).map((group) => <div key={group.title}><h2>{group.title}</h2>{group.links.map((link) => <a key={link.href} href={link.href}>{link.label}</a>)}</div>)}
   </Footer>;
 }

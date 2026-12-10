@@ -1,2 +1,67 @@
-"use client";import {useState} from "react";import type {UiStrings} from "@/lib/ui-strings";
-export function ContactForm({strings:s}:{strings:UiStrings}){const [state,setState]=useState("idle"),[status,setStatus]=useState("");async function submit(e:React.FormEvent<HTMLFormElement>){e.preventDefault();const form=e.currentTarget,data=new FormData(form),email=String(data.get("email")||"");if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){setState("error");setStatus(s.validEmail);return}setState("loading");setStatus(s.sending);try{const r=await fetch("/api/contact",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:data.get("name"),email,message:data.get("message"),calendar_code:data.get("calendar_code")})});const result=await r.json();if(!r.ok)throw new Error(result.message||s.genericError);setState("success");setStatus(`${s.sent} ${s.reply} ${email}.`);form.reset()}catch(err){setState("error");setStatus(err instanceof Error?err.message:s.genericError)}}return <form className="contact-form" data-shipsite-contact data-tool="contact-message" data-tool-id="contact-message" data-tool-state={state} onSubmit={submit}><div><label htmlFor="contact-name">{s.contactName}</label><input id="contact-name" name="name" data-tool-input="contact-name" autoComplete="name" required/></div><div><label htmlFor="contact-email">{s.contactEmail}</label><input id="contact-email" name="email" type="email" data-tool-input="contact-email" autoComplete="email" required aria-describedby={state==="error"?"contact-status":undefined}/></div><div><label htmlFor="contact-code">{s.contactCode}</label><input id="contact-code" name="calendar_code" data-tool-input="contact-code" placeholder="K7M2P Q4X8D"/></div><div><label htmlFor="contact-message">{s.contactMessage}</label><textarea id="contact-message" name="message" data-tool-input="contact-body" rows={7} required placeholder="Tell us what happened and what you expected instead."/></div><button className="button" type="submit" aria-busy={state==="loading"}>{state==="loading"?s.sending:s.send}</button><p id="contact-status" data-shipsite-status data-tool-output role="status" aria-live="polite" className={state==="error"?"error":"form-status"}>{status}</p></form>}
+"use client";
+
+import { FormEvent, useState } from "react";
+import type { UiStrings } from "@/lib/ui-strings";
+
+export function ContactForm({ s }: { s: UiStrings }) {
+  const [status, setStatus] = useState("");
+  const [busy, setBusy] = useState(false);
+
+  async function submit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const form = event.currentTarget;
+    const data = new FormData(form);
+    const email = String(data.get("email") || "");
+    const message = String(data.get("message") || "");
+    if (message.trim().length < 10) {
+      setStatus(s.messageTooShort);
+      return;
+    }
+    setBusy(true);
+    setStatus(s.sendingMessage);
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({
+          name: String(data.get("name") || ""),
+          email,
+          message,
+          calendarCode: String(data.get("calendarCode") || ""),
+        }),
+      });
+      const result = await response.json();
+      setStatus(result.message || (response.ok ? s.messageSent : s.messageFailed));
+      if (response.ok) form.reset();
+    } catch {
+      setStatus(s.messageFailed);
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <form className="tool-card contact-form" data-shipsite-contact data-tool="contact-message" data-tool-input="contact-body" onSubmit={submit}>
+      <label>
+        {s.nameOptional}
+        <input name="name" autoComplete="name" />
+      </label>
+      <label>
+        {s.emailLabel}
+        <input type="email" name="email" required autoComplete="email" placeholder={s.emailPlaceholder} />
+      </label>
+      <label>
+        {s.messageLabel}
+        <textarea name="message" required minLength={10} rows={7} placeholder={s.messagePlaceholder} />
+      </label>
+      <label>
+        {s.calendarCodeOptional}
+        <input name="calendarCode" />
+      </label>
+      <button className="button button-primary" type="submit" aria-busy={busy} aria-disabled={busy}>
+        {busy ? s.sendingMessage : s.sendMessage}
+      </button>
+      <p data-shipsite-status data-tool-output="contact-message" role="status" aria-live="polite">{status}</p>
+    </form>
+  );
+}

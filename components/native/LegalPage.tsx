@@ -1,5 +1,20 @@
-import { SiteHeader,SiteFooter } from "@/components/site/SiteChrome";
-import { Section } from "@/components/Layout";
+import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
+import { Container, Section } from "@/components/Layout";
 import type { ContentDocument } from "@/lib/content";
+import { siteConfig as config } from "@/lib/site-config";
+import { SectionBody } from "./PageParts";
+import { renderCopy } from "./CopyText";
+import { uiStringsFor } from "@/lib/ui-strings";
 
-export function LegalPage({content,path}:{content:ContentDocument;path:string}){return <><SiteHeader path={path}/><main id="main"><div className="page-intro light-section"><div className="opening"><h1>{content.h1}</h1><p className="lede">{content.heroText}</p></div></div><div className="light-section">{content.sections.map(section=><Section key={section.id} id={section.id} title={section.title}><p>{section.body}</p>{section.items?<ul>{section.items.map(item=><li key={item}>{item}</li>)}</ul>:null}{section.steps?<ol>{section.steps.map(step=><li key={step}>{step}</li>)}</ol>:null}{section.table?<div className="table-wrap"><table className="limits-table"><thead><tr>{section.table.headers.map(h=><th key={h}>{h}</th>)}</tr></thead><tbody>{section.table.rows.map(row=><tr key={row[0]}>{row.map((cell,i)=><td key={i} data-label={section.table.headers[i]}>{cell}</td>)}</tr>)}</tbody></table></div>:null}{section.id==="contact"||section.id==="refunds"?<a className="text-link" href="/contact/">Contact us about your calendar or purchase</a>:null}</Section>)}<Section id="back-to-calendar" title={path==="/refund-policy/"?"Start with the free calendar":"Make December feel personal"}><p>{path==="/refund-policy/"?"You never need to buy an extra to share notes with your friends.":"One link is all your group needs to begin."}</p><div className="closing-actions"><a className="button" href="/#create">Create my calendar link</a></div></Section></div></main><SiteFooter/></>}
+export function LegalPage({ content }: { content: ContentDocument; path: string }) {
+  const s = uiStringsFor(content.locale);
+  return <>
+    <SiteHeader config={config} />
+    <main id="main-content">
+      <div className="page-opening"><Container><h1>{content.h1}</h1><p className="lead">{renderCopy(content.heroText)}</p></Container></div>
+      {content.sections.map(section => <Section key={section.id} id={section.id} title={section.title}><SectionBody section={section} /></Section>)}
+      <Section id="back-to-calendar" title={s.legalClosingTitle} band><p>{s.legalClosingBody}</p><div className="closing-actions"><a className="button" href="/#create">{s.createCalendarLink}</a></div></Section>
+    </main>
+    <SiteFooter config={config} />
+  </>;
+}

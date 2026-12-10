@@ -1,5 +1,4 @@
 import { handleApi } from "./backend/app.mjs";
-import { getAssetFromKV } from "@cloudflare/kv-asset-handler";
 
 export default {
   async fetch(request, env, ctx) {
@@ -47,14 +46,11 @@ export default {
 
 async function serveAsset(request, env, ctx) {
   const url = new URL(request.url);
-  try {
-    return await getAssetFromKV({ request, waitUntil: (promise) => ctx.waitUntil(promise) }, { ASSET_NAMESPACE: env.__STATIC_CONTENT, ASSET_MANIFEST: env.__STATIC_CONTENT_MANIFEST ? JSON.parse(env.__STATIC_CONTENT_MANIFEST) : {}, mapRequestToAsset: (req) => new Request(new URL(req.url).pathname === "/" ? new URL("/index.html", req.url).href : req.url, req) });
-  } catch {}
   if (env.ASSETS) {
     const clean = new URL(url.href);
-    const assetPaths = [clean.pathname];
-    if (clean.pathname === "/" || clean.pathname.endsWith("/")) assetPaths.push(clean.pathname + "index.html");
-    else if (!/\.[a-z0-9]+$/i.test(clean.pathname)) assetPaths.push(clean.pathname + "/index.html", clean.pathname + ".html");
+    const assetPaths = url.pathname.startsWith("/c/") ? ["/c/calendar/index.html"] : [clean.pathname];
+    if (!assetPaths.length || clean.pathname === "/" || clean.pathname.endsWith("/")) assetPaths.push(clean.pathname + "index.html");
+    else if (!/\.[a-z0-9]+$/i.test(clean.pathname) && !url.pathname.startsWith("/c/")) assetPaths.push(clean.pathname + "/index.html", clean.pathname + ".html");
     for (const path of assetPaths) {
       const target = new URL(clean.href); target.pathname = path;
       const response = await env.ASSETS.fetch(new Request(target.href, request));

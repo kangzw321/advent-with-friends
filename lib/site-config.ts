@@ -194,7 +194,6 @@ export type SiteConfig = {
   };
   fontLinks?: string[];
   ogImage?: string | null;
-  brandLogo?: string | null;
   assetPlan?: AssetPlanEntry[];
   footerGroups?: { title: string; links: { label: string; href: string }[] }[];
   footerNote?: string | null;

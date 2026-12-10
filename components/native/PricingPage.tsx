@@ -1,8 +1,22 @@
-import { SiteHeader,SiteFooter } from "@/components/site/SiteChrome";
-import { Section } from "@/components/Layout";
-import content from "@/content/pricing.json";
-import { DoorArtwork } from "./PageParts";
+import { Cards, Container, Section } from "@/components/Layout";
+import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
+import rawContent from "@/content/pricing.json";
+import type { ContentDocument } from "@/lib/content";
 
-export default function PricingPage(){return <><SiteHeader path="/pricing/"/><main id="main"><div className="page-intro light-section"><div className="opening"><h1>{content.h1}</h1><p className="lede">{content.heroText}</p><div className="pricing-actions"><a className="button" href="/#create">{content.ctaPrimary.label}</a><a className="text-link" href="/contact/">{content.ctaSecondary.label}</a></div></div></div><div className="light-section"><Section id="plans" title="One free calendar. Three optional extras." lead="No subscriptions, no renewal dates and no charge for your friends."><div className="pricing-grid"><article className="plan-card"><h2>Free calendar</h2><p className="plan-price">$0</p><p>Everything your group needs for December.</p><ul><li>24 doors and one share link</li><li>400 characters per note</li><li>5 notes per friend, 3 writers per door</li><li>8 free stickers and daily opening</li></ul><a className="button" href="/#create">Create a free calendar</a></article>{content.sections.find(s=>s.id==="one-time-extras")?.items.map((item,i)=><article className="plan-card" key={item}><h2>{["Door Wrap","Golden Calendar","Festive Bundle"][i]}</h2><p className="plan-price">{["$2.99","$6.99","$9.99"][i]}</p><p>{item}</p><small>One-time optional extra · no recurring charge</small></article>)}</div></Section>
- {content.sections.filter(s=>!["free-vs-extras","one-time-extras"].includes(s.id)).map(section=><Section key={section.id} id={section.id} title={section.title} aside={section.id==="comparison"?<DoorArtwork variant="horizontal" caption={section.image?.caption||""}/>:undefined}><p>{section.body}</p>{section.table?<div className="table-wrap"><table className="limits-table"><thead><tr>{section.table.headers.map(h=><th key={h}>{h}</th>)}</tr></thead><tbody>{section.table.rows.map(row=><tr key={row[0]}>{row.map((cell,i)=><td key={i} data-label={section.table.headers[i]}>{cell}</td>)}</tr>)}</tbody></table></div>:null}{section.items?<ul>{section.items.map(item=><li key={item}>{item}</li>)}</ul>:null}{section.steps?<ol>{section.steps.map(step=><li key={step}>{step}</li>)}</ol>:null}{section.id==="buying-on-your-calendar"?<a className="text-link" href="/#create">Start with a free calendar</a>:null}</Section>)}
- <Section id="pricing-faq" title="Pricing questions"><dl className="faq-list">{content.faq.map(item=><details key={item.title}><summary>{item.title}</summary><p>{item.answer}</p></details>)}</dl><div className="closing-actions"><a className="button" href="/#create">Create a free calendar</a></div></Section></div></main><SiteFooter/></>}
+import { siteConfig as config } from "@/lib/site-config";
+import { uiStringsFor } from "@/lib/ui-strings";
+import { FaqList, SectionBody } from "./PageParts";
+import { renderCopy } from "./CopyText";
+
+const content = rawContent as unknown as ContentDocument;
+const strings = uiStringsFor(content.locale);
+const plans = content.sections.find((section) => section.id === "plans");
+
+function Price({ body }: { body: string }) {
+  const match = body.match(/^\$([\d.]+)/);
+  return <><p className="price"><sup>$</sup>{match?.[1] || body}</p><span className="price-note">{strings.oneTime}</span></>;
+}
+
+export default function PricingPage() {
+  return <><SiteHeader config={config} /><main id="main-content"><div className="page-opening pricing-intro"><Container><h1>{content.h1}</h1><p className="lead">{renderCopy(content.heroText)}</p></Container></div><div className="pricing-content"><Container><Section id="plans" title={plans?.title} lead={plans?.body}><Cards><article className="price-card free-card"><h2>{strings.free}</h2><p className="price"><sup>$</sup>0</p><span className="price-note">{strings.noCharge}</span><ul><li>{strings.twentyFourDoors}</li><li>{strings.unlimitedVisitors}</li><li>{strings.fiveNotesPerPerson}</li></ul><a className="button button-secondary" href="/#create-calendar">{content.ctas[0]?.label || strings.createCalendarLink}</a></article>{(plans?.items || []).map((item, index) => <article className={`price-card${index === 2 ? " featured" : ""}`} key={item.title}><h2>{item.title}</h2><Price body={item.body} /><ul>{(strings.pricingBenefits[index] || []).map((benefit) => <li key={benefit}>{benefit}</li>)}</ul></article>)}</Cards></Section></Container>{content.sections.filter((section) => section.id !== "plans" && section.id !== "faq").map((section) => <Section key={section.id} id={section.id} title={section.title} lead={section.body} band><SectionBody section={section} /></Section>)}<Section id="faq" title={content.sections.find((section) => section.id === "faq")?.title} lead={content.sections.find((section) => section.id === "faq")?.body}><FaqList items={content.faq} /><p><a className="text-link" href="/refund-policy/">{strings.readRefundPolicy}</a></p></Section></div></main><SiteFooter config={config} /></>;
+}

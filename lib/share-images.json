@@ -1,1 +1,8 @@
-{}
+{
+  "/images/paper-doors-hero.png": {
+    "src": "/images/derived/share/paper-doors-hero.24bc2748.1200x630.jpg",
+    "width": 1200,
+    "height": 630,
+    "sha": "24bc27485c1750234d11b1d725e73b6d5c3edc4c91115078fff6bf36b6977032"
+  }
+}

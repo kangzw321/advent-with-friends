@@ -96,7 +96,7 @@
     {
       "id": "your-files",
       "title": "Your Files",
-      "body": "Files processed in the cloud are uploaded to the operator's own storage. The switch beside the upload control is on by default: while it is on, a file is kept for at most 30 days, used only to test and improve this tool's quality, shared with no one else, and then deleted automatically with the deletion checked; with it off, the file is deleted as soon as the job finishes. Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+      "body": "This site does not ask you to upload media files. Calendar names, door notes, replies, optional email addresses and contact messages are stored so the service can deliver the features you request. Generated story pictures are drawn in your browser; the picture itself is not uploaded. Door content remains stored until the calendar owner deletes the calendar or asks us to remove it. Anonymous technical records may note whether a request succeeded, but do not include the text of a note or contact message."
     }
   ],
   "schema": {

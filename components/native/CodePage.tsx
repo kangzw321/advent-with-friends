@@ -1,7 +1,16 @@
-import { SiteHeader,SiteFooter } from "@/components/site/SiteChrome";
-import { Section,Points } from "@/components/Layout";
+import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
+import { Container, Section } from "@/components/Layout";
 import { OpenCalendar } from "./OpenCalendar";
-import { DoorArtwork } from "./PageParts";
-import content from "@/content/code.json";
+import { renderCopy } from "./CopyText";
+import { SectionBody, FaqList } from "./PageParts";
+import rawContent from "@/content/code.json";
+import type { ContentDocument } from "@/lib/content";
 import { uiStringsFor } from "@/lib/ui-strings";
-export default function CodePage(){const s=uiStringsFor("en");return <><SiteHeader path="/code/"/><main id="main"><section className="home-opening"><div className="opening"><div className="opening-head"><h1>{content.h1}</h1><p className="lede">{content.heroText}</p></div><OpenCalendar strings={s}/></div></section><div className="light-section">{content.sections.map(section=><Section key={section.id} id={section.id} title={section.title} aside={section.id==="filling-a-door"?<DoorArtwork variant="horizontal" caption={section.image?.caption||""}/>:undefined}><p>{section.body}</p>{section.items?<Points items={section.items.map(text=>({text}))}/>:null}{section.steps?<Points ordered items={section.steps.map(text=>({text}))}/>:null}{section.id==="where-to-find"?<a className="text-link" href="/contact/">Ask for help with a code</a>:null}</Section>)}<Section id="code-faq" title="Before you write"><dl className="faq-list">{content.faq.map(item=><details key={item.title}><summary>{item.title}</summary><p>{item.answer}</p></details>)}</dl><div className="closing-actions"><a className="button" href="#code-tool">Open a calendar code</a></div></Section></div></main><SiteFooter/></>}
+import { siteConfig as config } from "@/lib/site-config";
+
+const content = rawContent as unknown as ContentDocument;
+
+export default function CodePage() {
+  const s = uiStringsFor(content.locale);
+  return <><SiteHeader config={config} /><main id="main-content"><div className="code-shell"><div className="page-opening"><Container><h1>{content.h1}</h1><p className="lead">{renderCopy(content.heroText)}</p></Container></div><Container><OpenCalendar strings={s} /></Container></div>{content.sections.map((section, i) => <Section key={section.id} id={section.id} title={section.title} band={i % 2 === 1} aside={section.image ? <figure className="paper-picture"><img src={section.image.src} alt={section.image.alt} width={section.image.width} height={section.image.height} /><figcaption>{section.image.caption}</figcaption></figure> : undefined}><SectionBody section={section} /></Section>)}<Section id="code-faq" title="Opening a calendar, answered"><FaqList items={content.faq} /><div className="closing-actions"><a className="button" href={content.ctas[0]?.href || "/#create-calendar"}>{content.ctas[0]?.label || s.createCalendarLink}</a></div></Section></main><SiteFooter config={config} /></>;
+}
