@@ -1,0 +1,7 @@
+import { SiteHeader,SiteFooter } from "@/components/site/SiteChrome";
+import { Section,Points } from "@/components/Layout";
+import { OpenCalendar } from "./OpenCalendar";
+import { DoorArtwork } from "./PageParts";
+import content from "@/content/code.json";
+import { uiStringsFor } from "@/lib/ui-strings";
+export default function CodePage(){const s=uiStringsFor("en");return <><SiteHeader path="/code/"/><main id="main"><section className="home-opening"><div className="opening"><div className="opening-head"><h1>{content.h1}</h1><p className="lede">{content.heroText}</p></div><OpenCalendar strings={s}/></div></section><div className="light-section">{content.sections.map(section=><Section key={section.id} id={section.id} title={section.title} aside={section.id==="filling-a-door"?<DoorArtwork variant="horizontal" caption={section.image?.caption||""}/>:undefined}><p>{section.body}</p>{section.items?<Points items={section.items.map(text=>({text}))}/>:null}{section.steps?<Points ordered items={section.steps.map(text=>({text}))}/>:null}{section.id==="where-to-find"?<a className="text-link" href="/contact/">Ask for help with a code</a>:null}</Section>)}<Section id="code-faq" title="Before you write"><dl className="faq-list">{content.faq.map(item=><details key={item.title}><summary>{item.title}</summary><p>{item.answer}</p></details>)}</dl><div className="closing-actions"><a className="button" href="#code-tool">Open a calendar code</a></div></Section></div></main><SiteFooter/></>}

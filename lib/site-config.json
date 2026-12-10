@@ -1,0 +1,1702 @@
+{
+  "title": "Advent With Friends – Free Shared Advent Calendar for Your Group Chat",
+  "description": "Create a free shared advent calendar for friends: send one link, they write secret notes behind 24 doors, you open one each day Dec 1–24. No app, no sign-up.",
+  "brandName": "Advent with Friends",
+  "domain": "advent-with-friends.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Advent with Friends – Free Shared Advent Calendar for Your Group Chat",
+      "description": "Advent with Friends is a free shared advent calendar for your group chat: one link, 24 doors, secret notes from friends, one door opened a day in December.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Home",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "f87b2218abe86b0903dd457cc454800f2d82a3797af2cb07f6a57943f9eaf55b",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:419e188de34e1993a49565401e083d02d600d87bbe2da49f249dee3da5b192d0",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-05"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Advent with Friends Pricing – Free & One-Time Extras",
+      "description": "Advent with Friends pricing: the calendar is free; extras (Door Wrap, Golden Calendar, Festive Bundle) are one-time payments from $2.99. No subscription.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "6c217ddbc704dedd2f3d106ab7b56a5ad721e292eea717fdfce93efbb021dc05",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:86122cb568ee7b311ce5f313a626f4342917e2e5a8ac032a2aba0dcaa1cd84cd",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-05"
+    },
+    {
+      "path": "/code/",
+      "contentKey": "code",
+      "title": "Advent Calendar Code – Open a Friend's Calendar | Advent with Friends",
+      "description": "Enter the short code from a friend's story picture to open their shared advent calendar: pick an empty door and seal a note. No sign-up, nothing to install.",
+      "index": false,
+      "canonical": "/code/",
+      "navLabel": "Enter a code",
+      "role": "tool_variant",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/code/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "cd7b63586de0b8127ab0517ebaa47e6fd74c861af3b1c22a1d80fd517b288d40",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:a82de6d3f1b830d0c35e658e407b3c95ac56fa11c05b2c66fa24ff013c002c8a",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-05"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Advent with Friends",
+      "description": "Contact Advent with Friends about a calendar that looks wrong, a paid extra, a refund or your data: write through the form on this page; here's what to include.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "f29dbe727523e7686d560e3e32e855e583ab74260ad143bd86e4ea5f5b9f161f",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:fac22783ace8c1d3070ebde6da80006eeb7372cda7fec2aae99a32bf64a6deab",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-05"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Advent with Friends Privacy Policy",
+      "description": "What Advent with Friends collects to run your shared advent calendar (first name, notes, the manage password): why it is kept, and how it is deleted.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "f124ed2d7682bf64c1008ede39b90f254c177f3bc53bae36dd6d552557ebac82",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:ffdd05128bc6694c4e11e29eed121610f9d2a2e205d3da3e9c187c2417db8b4b",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-05"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Advent with Friends Terms of Use",
+      "description": "The rules for using Advent with Friends: a free shared advent calendar, optional one-time extras, fair-use rules for notes, and the site's independence.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "70381877826ef0ea6d8b4a3b1b1996fe9a709e26ab65f5ca749bec5ce2d27bcb",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:9adafbdd9471a5f3c881a6431ccd1b3becfc761df8a0ac5ac1c75b03086b9c5c",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-05"
+    },
+    {
+      "path": "/refund-policy/",
+      "contentKey": "refund-policy",
+      "title": "Advent with Friends Refund Policy",
+      "description": "Advent with Friends refunds: extras are one-time digital purchases. If one doesn't unlock or work, write within 14 days and it is fixed or refunded.",
+      "index": false,
+      "canonical": "/refund-policy/",
+      "navLabel": "Refunds",
+      "role": "legal",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund-policy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "ad40780d8f85e2175adc94ab3e620a03ae6926985135be389647550cdd6454b8",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:97b5bdb7fc1eba6579981acf554de8147c05c0754c51330ade19660ecd0d7d4b",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-05"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    },
+    {
+      "label": "Enter a code",
+      "href": "/code/"
+    }
+  ],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+    "background": "#0e3b2e",
+    "surface": "#174c3c",
+    "text": "#fff8e8",
+    "accent": "#ffb4a2",
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "",
+    "navigationModel": "",
+    "heroComposition": "",
+    "radiusFamily": "",
+    "buttonGeometry": "",
+    "surfaceTreatment": "",
+    "backgroundTexture": "",
+    "dataDisplay": "",
+    "iconLanguage": "",
+    "sectionSequence": [
+      "create",
+      "how",
+      "definition",
+      "chat-fit",
+      "free-limits",
+      "code-story",
+      "reciprocity",
+      "note-inspiration",
+      "audiences",
+      "meaning",
+      "organizer-guidance",
+      "owner-control"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "",
+      "",
+      ""
+    ],
+    "typeScale": 1.4,
+    "headingWeight": 600,
+    "headingCase": "none",
+    "contentMeasure": 72,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#0e3b2e",
+      "surface": "#174c3c",
+      "text": "#fff8e8",
+      "accent": "#ffb4a2",
+      "secondary": "#f2c14e",
+      "gradient": {
+        "angle": 180,
+        "from": "#2b4a3c",
+        "to": "#565f51"
+      },
+      "font": "\"Nunito Sans\", Arial, sans-serif",
+      "headingFont": "Lora, Georgia, serif"
+    },
+    "variantDefaults": {
+      "hero": "",
+      "tool": "",
+      "cards": ""
+    },
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 0.9,
+        "group": 1,
+        "section": 1.2
+      },
+      "headingTracking": "-0.02em",
+      "displayFloorBoost": 1.05,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.7,
+        "distance": 0.6,
+        "ease": "cubic-bezier(0.2,0.8,0.2,1)"
+      }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Your people, behind every door.",
+      "lede": "Make 24 doors, share one link, and let your friends fill December with secret notes."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "短标题、单句导语与工具同属一个深绿色开场，标题不另占装饰性大屏",
+          "source": "how-it-works",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "一张暖边绿卡承载姓名、三风格与唯一主按钮；结果在同卡替换表单并显示 24 门",
+          "label": "Make your calendar",
+          "capability": "create-calendar",
+          "motion": "完成时结果轻微上移进入，门号保持可读"
+        },
+        {
+          "type": "steps",
+          "variant": "五步编号阅读，步骤标题与说明紧贴，必要时配代码绘制的迷你门态",
+          "source": "how-it-works"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "prose",
+              "source": "what-is",
+              "span": 7
+            },
+            {
+              "type": "media",
+              "variant": "纵向纸门 editorial 插图",
+              "source": "what-is",
+              "span": 5
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "variant": "无图标四组短阅读，以间距而非重复描边分组",
+          "source": "made-for-group-chats"
+        },
+        {
+          "type": "table",
+          "variant": "真实三列表格，手机转为带字段名的额度行卡",
+          "source": "free-calendar",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "prose",
+              "source": "calendar-code",
+              "span": 7
+            },
+            {
+              "type": "media",
+              "variant": "横向门与故事图纸张静物插图",
+              "source": "calendar-code",
+              "span": 5
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "source": "friends-start-their-own"
+        },
+        {
+          "type": "cards",
+          "variant": "十条写笺灵感分两栏阅读，不做图标卡片墙",
+          "source": "note-ideas"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "prose",
+              "source": "who-its-for",
+              "span": 6
+            },
+            {
+              "type": "prose",
+              "source": "why-a-friends-calendar",
+              "span": 6
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "prose",
+              "source": "organizer-tips",
+              "span": 7
+            },
+            {
+              "type": "media",
+              "source": "organizer-tips",
+              "span": 5
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "source": "owner-controls"
+        },
+        {
+          "type": "faq",
+          "variant": "单栏手风琴，答案完整保留",
+          "source": "faq"
+        },
+        {
+          "type": "actions",
+          "variant": "全页最后一个内容动作仅为 Make my calendar，锚回本页建历卡",
+          "source": "make-your-calendar"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "source": "plans",
+            "emphasis": "lead"
+          },
+          {
+            "type": "cards",
+            "variant": "三张同高购买卡首屏并列，价格最大，Golden Calendar 仅以色阶与推荐文字突出",
+            "source": "plans",
+            "collapse": "stack"
+          },
+          {
+            "type": "table",
+            "source": "comparison",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "prose",
+                "source": "comparison",
+                "span": 8
+              },
+              {
+                "type": "media",
+                "source": "comparison",
+                "span": 4
+              }
+            ]
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/code/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "source": "enter-your-code",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "单字段与 Open calendar 主按钮在首屏大卡中，错误在字段旁",
+            "label": "Enter a calendar code",
+            "capability": "open-calendar-code"
+          },
+          {
+            "type": "steps",
+            "source": "how-it-works"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "prose",
+                "source": "filling-a-door",
+                "span": 7
+              },
+              {
+                "type": "media",
+                "source": "filling-a-door",
+                "span": 5
+              }
+            ]
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "actions",
+            "variant": "全页最后一个内容动作返回本页代码框",
+            "source": "enter-your-code"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "source": "what-to-write",
+            "emphasis": "lead"
+          },
+          {
+            "type": "form",
+            "capability": "contact-message",
+            "children": [
+              {
+                "type": "input",
+                "label": "Your name",
+                "name": "contact-name",
+                "required": true
+              },
+              {
+                "type": "input",
+                "label": "Email for a reply",
+                "name": "contact-email",
+                "required": true,
+                "inputType": "email"
+              },
+              {
+                "type": "input",
+                "label": "Calendar code (optional)",
+                "name": "contact-code"
+              },
+              {
+                "type": "textarea",
+                "label": "What happened?",
+                "name": "contact-body",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "prose",
+                "source": "what-to-write",
+                "span": 7
+              },
+              {
+                "type": "prose",
+                "source": "what-we-cannot-help-with",
+                "span": 5
+              }
+            ]
+          },
+          {
+            "type": "media",
+            "variant": "小型横向纸门插图，位于说明之后，绝不延迟表单",
+            "source": "what-to-write"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "what-the-site-collects",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "how-it-is-used"
+          },
+          {
+            "type": "prose",
+            "source": "keeping-and-deletion"
+          },
+          {
+            "type": "prose",
+            "source": "your-rights"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "the-service",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "fair-use"
+          },
+          {
+            "type": "prose",
+            "source": "paid-extras"
+          },
+          {
+            "type": "prose",
+            "source": "no-warranty"
+          },
+          {
+            "type": "prose",
+            "source": "changes-to-these-terms"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund-policy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "the-short-version",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "how-to-ask"
+          },
+          {
+            "type": "prose",
+            "source": "what-is-not-covered"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "短标题、单句导语与工具同属一个深绿色开场，标题不另占装饰性大屏",
+            "source": "how-it-works",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "一张暖边绿卡承载姓名、三风格与唯一主按钮；结果在同卡替换表单并显示 24 门",
+            "label": "Make your calendar",
+            "capability": "create-calendar",
+            "motion": "完成时结果轻微上移进入，门号保持可读"
+          },
+          {
+            "type": "steps",
+            "variant": "五步编号阅读，步骤标题与说明紧贴，必要时配代码绘制的迷你门态",
+            "source": "how-it-works"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "prose",
+                "source": "what-is",
+                "span": 7
+              },
+              {
+                "type": "media",
+                "variant": "纵向纸门 editorial 插图",
+                "source": "what-is",
+                "span": 5
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "variant": "无图标四组短阅读，以间距而非重复描边分组",
+            "source": "made-for-group-chats"
+          },
+          {
+            "type": "table",
+            "variant": "真实三列表格，手机转为带字段名的额度行卡",
+            "source": "free-calendar",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "prose",
+                "source": "calendar-code",
+                "span": 7
+              },
+              {
+                "type": "media",
+                "variant": "横向门与故事图纸张静物插图",
+                "source": "calendar-code",
+                "span": 5
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "friends-start-their-own"
+          },
+          {
+            "type": "cards",
+            "variant": "十条写笺灵感分两栏阅读，不做图标卡片墙",
+            "source": "note-ideas"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "prose",
+                "source": "who-its-for",
+                "span": 6
+              },
+              {
+                "type": "prose",
+                "source": "why-a-friends-calendar",
+                "span": 6
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "prose",
+                "source": "organizer-tips",
+                "span": 7
+              },
+              {
+                "type": "media",
+                "source": "organizer-tips",
+                "span": 5
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "owner-controls"
+          },
+          {
+            "type": "faq",
+            "variant": "单栏手风琴，答案完整保留",
+            "source": "faq"
+          },
+          {
+            "type": "actions",
+            "variant": "全页最后一个内容动作仅为 Make my calendar，锚回本页建历卡",
+            "source": "make-your-calendar"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [],
+  "toolSpecs": [
+    {
+      "id": "create-calendar",
+      "title": "Make your calendar",
+      "jtbd": "Create a 24-door shared advent calendar from the owner's first name and a style choice, instantly returning the calendar with a share link, a short entry code, and a saveable story picture that carries the code.",
+      "inputs": [
+        {
+          "id": "owner-name",
+          "kind": "text",
+          "label": "Your first name",
+          "placeholder": "e.g. Maya",
+          "required": true
+        },
+        {
+          "id": "door-style",
+          "kind": "select",
+          "label": "Choose a door style",
+          "required": true,
+          "options": [
+            {
+              "value": "gingerbread",
+              "label": "Gingerbread"
+            },
+            {
+              "value": "snowy",
+              "label": "Snowy"
+            },
+            {
+              "value": "candy-cane",
+              "label": "Candy cane"
+            }
+          ]
+        }
+      ],
+      "output": {
+        "label": "Your calendar is ready",
+        "description": "Visible owner title, 0 of 24 doors filled, a working share URL built from this site's actual origin and returned token, grouped 10-character entry code, the actual one-time manage password, and a Down"
+      },
+      "acceptance": [
+        {
+          "id": "maya-gingerbread",
+          "given": {
+            "owner-name": "Maya",
+            "door-style": "gingerbread"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Maya"
+            },
+            {
+              "kind": "contains",
+              "value": "0 of 24"
+            },
+            {
+              "kind": "contains",
+              "value": "Calendar code"
+            },
+            {
+              "kind": "contains",
+              "value": "Download story picture"
+            }
+          ]
+        },
+        {
+          "id": "alex-snowy",
+          "given": {
+            "owner-name": "Alex",
+            "door-style": "snowy"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Alex"
+            },
+            {
+              "kind": "contains",
+              "value": "Snowy"
+            },
+            {
+              "kind": "contains",
+              "value": "Share calendar"
+            },
+            {
+              "kind": "non-empty"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Creation and story rendering run in the browser; the calendar title, style, notes and deletion credential sync to the site's own storage so friends can open the shared link."
+    },
+    {
+      "id": "friend-note",
+      "title": "Fill a door",
+      "jtbd": "Let any friend opening the link pick an empty door (next empty pre-selected), choose a sticker, and seal a note of up to 400 characters, signed or anonymous, hidden until its December day; free: 5 notes per friend, 3 per door.",
+      "inputs": [
+        {
+          "id": "calendar-link",
+          "kind": "text",
+          "label": "Friend's calendar link",
+          "placeholder": "Paste the calendar link",
+          "required": true
+        },
+        {
+          "id": "door-number",
+          "kind": "number",
+          "label": "Door",
+          "required": true
+        },
+        {
+          "id": "sticker",
+          "kind": "select",
+          "label": "Sticker",
+          "required": true,
+          "options": [
+            {
+              "value": "star",
+              "label": "Star"
+            },
+            {
+              "value": "gift",
+              "label": "Gift"
+            },
+            {
+              "value": "bell",
+              "label": "Bell"
+            },
+            {
+              "value": "tree",
+              "label": "Tree"
+            },
+            {
+              "value": "heart",
+              "label": "Heart"
+            },
+            {
+              "value": "snow",
+              "label": "Snow"
+            },
+            {
+              "value": "cocoa",
+              "label": "Cocoa"
+            },
+            {
+              "value": "candy",
+              "label": "Candy"
+            }
+          ]
+        },
+        {
+          "id": "note",
+          "kind": "text",
+          "label": "Secret note",
+          "placeholder": "Write a memory, joke or plan",
+          "required": true,
+          "multiline": true,
+          "typical": {
+            "kind": "text",
+            "profile": "A personal holiday note of one to three sentences, up to 400 characters"
+          }
+        },
+        {
+          "id": "sender-name",
+          "kind": "text",
+          "label": "From (leave blank to stay anonymous)",
+          "placeholder": "Your first name"
+        }
+      ],
+      "output": {
+        "label": "Note sealed",
+        "description": "The selected door, hidden-until date, sender state and next empty door; the sealed text is no longer shown."
+      },
+      "acceptance": [
+        {
+          "id": "signed-note",
+          "given": {
+            "calendar-link": "https://adventwithfriends.org/c/maya-7k2p",
+            "door-number": "3",
+            "sticker": "star",
+            "note": "Remember the night the tent collapsed? Same spot next summer.",
+            "sender-name": "Alex"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Door 3"
+            },
+            {
+              "kind": "contains",
+              "value": "sealed"
+            },
+            {
+              "kind": "contains",
+              "value": "Alex"
+            },
+            {
+              "kind": "not-contains",
+              "value": "Remember the night"
+            }
+          ]
+        },
+        {
+          "id": "too-long",
+          "given": {
+            "calendar-link": "https://adventwithfriends.org/c/maya-7k2p",
+            "door-number": "3",
+            "sticker": "gift",
+            "note": "This note is deliberately longer than four hundred characters so that the writer can see the actionable length error before anything is sealed. It keeps going with a friendly memory about our group chat, the holiday dinner, the train we nearly missed, the songs we played, the ridiculous photographs, and the plan to meet again in January when everyone is finally back in town and has time.",
+            "sender-name": "Sam"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "400 characters"
+            }
+          ],
+          "expectedState": "error"
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Note validation and door selection run in the browser; sealed notes sync to the site's own storage so the owner can read them on their December day."
+    },
+    {
+      "id": "daily-doors",
+      "title": "Open today's door",
+      "jtbd": "Open one door per day from December 1 to 24 in the owner's timezone, showing the note behind it, with late-filled doors opening immediately, a thank-you reply to the writer, and doors staying open after December 24.",
+      "inputs": [
+        {
+          "id": "manage-link",
+          "kind": "text",
+          "label": "Your calendar or manage link",
+          "placeholder": "Paste your calendar link",
+          "required": true
+        },
+        {
+          "id": "owner-timezone",
+          "kind": "text",
+          "label": "Your timezone",
+          "placeholder": "e.g. America/New_York",
+          "required": true
+        },
+        {
+          "id": "door-day",
+          "kind": "number",
+          "label": "Door to open",
+          "required": true
+        }
+      ],
+      "output": {
+        "label": "Door opening",
+        "description": "The readable note behind the opened door, its sticker and signature, a thank-you reply field, and an honest locked or already-open status for other doors."
+      },
+      "acceptance": [
+        {
+          "id": "open-day",
+          "given": {
+            "manage-link": "https://adventwithfriends.org/c/maya-7k2p",
+            "owner-timezone": "America/New_York",
+            "door-day": "1"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Door 1"
+            },
+            {
+              "kind": "non-empty"
+            },
+            {
+              "kind": "contains",
+              "value": "Thank"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Door state is calculated in the browser from the stored owner's timezone; reading and thank-you replies sync to the site's own storage."
+    },
+    {
+      "id": "reciprocity-manage",
+      "title": "Make your own and manage",
+      "jtbd": "After a friend seals a note, offer them their own calendar in the same tap with a pre-written message to send back; the owner can delete the whole calendar and every note with their manage password.",
+      "inputs": [
+        {
+          "id": "sealed-calendar",
+          "kind": "text",
+          "label": "Calendar you just wrote in",
+          "required": true
+        },
+        {
+          "id": "friend-name",
+          "kind": "text",
+          "label": "Your first name",
+          "required": true
+        },
+        {
+          "id": "manage-password",
+          "kind": "text",
+          "label": "Manage password (owners only)"
+        }
+      ],
+      "output": {
+        "label": "Your turn",
+        "description": "A Make your own calendar action, a pre-written return message with the new link, and a separate owner deletion confirmation requiring the manage password."
+      },
+      "acceptance": [
+        {
+          "id": "reciprocal-calendar",
+          "given": {
+            "sealed-calendar": "https://adventwithfriends.org/c/maya-7k2p",
+            "friend-name": "Alex"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Alex"
+            },
+            {
+              "kind": "contains",
+              "value": "Make your own calendar"
+            },
+            {
+              "kind": "contains",
+              "value": "I made a calendar for you"
+            }
+          ]
+        },
+        {
+          "id": "wrong-password",
+          "given": {
+            "sealed-calendar": "https://adventwithfriends.org/c/maya-7k2p",
+            "friend-name": "Alex",
+            "manage-password": "wrong-password"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Manage password doesn't match"
+            }
+          ],
+          "expectedState": "error"
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Reciprocal creation and credential checks are initiated in the browser; creation and deletion are completed against the site's own calendar storage."
+    },
+    {
+      "id": "open-calendar-code",
+      "title": "Enter a calendar code",
+      "jtbd": "Open the exact shared calendar identified by a visitor's 10-character code, ignoring spaces and letter case, then place the friend at its next empty door; keep the typed code and show a visible actionable error when no calendar matches or i",
+      "inputs": [
+        {
+          "id": "calendar-code",
+          "kind": "text",
+          "label": "Calendar code",
+          "placeholder": "e.g. K7M2P Q4X8D",
+          "required": true
+        }
+      ],
+      "output": {
+        "label": "Calendar opened",
+        "description": "The owner's named 24-door calendar with the next empty door pre-selected, or a red-outlined field and a specific not-found or deleted message."
+      },
+      "acceptance": [
+        {
+          "id": "formatted-code",
+          "given": {
+            "calendar-code": "K7M2P Q4X8D"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "24 doors"
+            },
+            {
+              "kind": "contains",
+              "value": "next empty door"
+            }
+          ]
+        },
+        {
+          "id": "unknown-code",
+          "given": {
+            "calendar-code": "00000 00000"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "We could not find a calendar with that code"
+            },
+            {
+              "kind": "contains",
+              "value": "Check each letter and number"
+            }
+          ],
+          "expectedState": "error"
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Code formatting happens in the browser; the code is checked against the site's own calendar index to open shared doors."
+    },
+    {
+      "id": "contact-message",
+      "title": "Contact Advent with Friends",
+      "jtbd": "Send a visitor's support message with their reply email and optional calendar code through the site's monitored contact channel, validate all required fields, and show a truthful sent or failed status without discarding the message.",
+      "inputs": [
+        {
+          "id": "contact-name",
+          "kind": "text",
+          "label": "Your name",
+          "required": true
+        },
+        {
+          "id": "contact-email",
+          "kind": "text",
+          "label": "Email for a reply",
+          "placeholder": "you@example.com",
+          "required": true
+        },
+        {
+          "id": "contact-body",
+          "kind": "text",
+          "label": "What happened?",
+          "required": true,
+          "multiline": true,
+          "typical": {
+            "kind": "text",
+            "profile": "A short support message describing the calendar, purchase or data request"
+          }
+        },
+        {
+          "id": "contact-code",
+          "kind": "text",
+          "label": "Calendar code (optional)"
+        }
+      ],
+      "output": {
+        "label": "Message status",
+        "description": "A visible confirmation that the message was sent, or an actionable failure that preserves every field."
+      },
+      "acceptance": [
+        {
+          "id": "support-message",
+          "given": {
+            "contact-name": "Maya",
+            "contact-email": "maya@example.com",
+            "contact-body": "Door 3 looks wrong and I expected it to open today.",
+            "contact-code": "K7M2P Q4X8D"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Message sent"
+            },
+            {
+              "kind": "contains",
+              "value": "maya@example.com"
+            }
+          ]
+        },
+        {
+          "id": "invalid-email",
+          "given": {
+            "contact-name": "Maya",
+            "contact-email": "not-an-email",
+            "contact-body": "Please help with my calendar.",
+            "contact-code": ""
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Enter a valid email address"
+            }
+          ],
+          "expectedState": "error"
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Validation runs in the browser; submitting sends these fields only to the site's monitored contact channel."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Create a 24-door shared advent calendar from the owner's first name and a style choice, instantly returning the calendar with a share link, a short entry code, and a saveable story picture that carries the code.",
+      "Let any friend opening the link pick an empty door (next empty pre-selected), choose a sticker, and seal a note of up to 400 characters, signed or anonymous, hidden until its December day; free: 5 notes per friend, 3 per door.",
+      "Open one door per day from December 1 to 24 in the owner's timezone, showing the note behind it, with late-filled doors opening immediately, a thank-you reply to the writer, and doors staying open after December 24.",
+      "After a friend seals a note, offer them their own calendar in the same tap with a pre-written message to send back; the owner can delete the whole calendar and every note with their manage password."
+    ],
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
+    ]
+  },
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
+  "demandSelectionHash": "004c573719c60ccbbed6b861c9c234c1239b88898dcbab36461af16ae1b6677c",
+  "assetPlan": [
+    {
+      "path": "/images/paper-doors-hero.png",
+      "subject": "Handmade paper advent calendar doors",
+      "purpose": "",
+      "alt": "Handmade paper advent calendar with small numbered doors",
+      "source": "https://images.pexels.com/photos/35114274/pexels-photo-35114274.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/handcrafted-advent-calendar-with-festive-decor-35114274/",
+      "license": "pexels-license",
+      "attribution": "Nati via Pexels",
+      "kind": "decorative",
+      "role": "hero-subject",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "",
+      "shape": "",
+      "caption": "A handmade paper calendar turns the countdown into twenty-four small openings."
+    },
+    {
+      "path": "/images/paper-door-history.png",
+      "subject": "Traditional paper advent calendar craft",
+      "purpose": "",
+      "alt": "Traditional paper advent calendar with illustrated doors",
+      "source": "https://images.pexels.com/photos/19312033/pexels-photo-19312033.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/paper-envelopes-with-christmas-decorations-19312033/",
+      "license": "pexels-license",
+      "attribution": "Nati via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "what-is",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "",
+      "shape": ""
+    },
+    {
+      "path": "/images/code-story-paper.png",
+      "subject": "Hands sending a holiday message on a phone",
+      "purpose": "",
+      "alt": "Hands holding a phone while sending a holiday message",
+      "source": "https://images.pexels.com/photos/8274735/pexels-photo-8274735.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/a-person-holding-a-smartphone-8274735/",
+      "license": "pexels-license",
+      "attribution": "Ron Lach via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "calendar-code",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "",
+      "shape": ""
+    },
+    {
+      "path": "/images/organizer-paper-doors.png",
+      "subject": "Friends writing festive notes together",
+      "purpose": "",
+      "alt": "Friends writing holiday notes on cards together",
+      "source": "https://images.pexels.com/photos/5847732/pexels-photo-5847732.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/person-writing-on-white-paper-5847732/",
+      "license": "pexels-license",
+      "attribution": "RDNE Stock project via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "organizer-tips",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "",
+      "shape": ""
+    },
+    {
+      "path": "/images/golden-paper-calendar.png",
+      "subject": "Gold wrapping paper and festive craft materials",
+      "purpose": "",
+      "alt": "Gold gift wrap and festive paper craft materials",
+      "source": "https://images.pexels.com/photos/6638269/pexels-photo-6638269.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/golden-wrapping-paper-in-close-up-view-6638269/",
+      "license": "pexels-license",
+      "attribution": "Jan Kopřiva via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/pricing/",
+      "sectionId": "comparison",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "",
+      "shape": ""
+    },
+    {
+      "path": "/images/code-door-entry.png",
+      "subject": "A friend writing a personal holiday note",
+      "purpose": "",
+      "alt": "A person writing a personal holiday note on a card",
+      "source": "https://images.pexels.com/photos/6149057/pexels-photo-6149057.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/happy-new-year-2021-on-red-paper-6149057/",
+      "license": "pexels-license",
+      "attribution": "olia danilevich via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/code/",
+      "sectionId": "filling-a-door",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "",
+      "shape": ""
+    },
+    {
+      "path": "/images/contact-open-door.png",
+      "subject": "Hands writing a message at a table",
+      "purpose": "",
+      "alt": "Hands writing a message on paper at a table",
+      "source": "https://images.pexels.com/photos/3951836/pexels-photo-3951836.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/white-paper-with-red-text-3951836/",
+      "license": "pexels-license",
+      "attribution": "Castorly Stock via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/contact/",
+      "sectionId": "what-to-write",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "",
+      "shape": ""
+    },
+    {
+      "path": "/images/entities/note-length.svg",
+      "subject": "Note length",
+      "purpose": "",
+      "alt": "Note length",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "note-length",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/notes-per-friend.svg",
+      "subject": "Notes per friend",
+      "purpose": "",
+      "alt": "Notes per friend",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "notes-per-friend",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/writers-per-door.svg",
+      "subject": "Writers per door",
+      "purpose": "",
+      "alt": "Writers per door",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "writers-per-door",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/styled-notes.svg",
+      "subject": "Styled notes",
+      "purpose": "",
+      "alt": "Styled notes",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "styled-notes",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/premium-wraps.svg",
+      "subject": "Premium wraps",
+      "purpose": "",
+      "alt": "Premium wraps",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "premium-wraps",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/upgraded-calendars.svg",
+      "subject": "Upgraded calendars",
+      "purpose": "",
+      "alt": "Upgraded calendars",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "upgraded-calendars",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/styled-doors.svg",
+      "subject": "Styled doors",
+      "purpose": "",
+      "alt": "Styled doors",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "styled-doors",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/season-days.svg",
+      "subject": "Season days",
+      "purpose": "",
+      "alt": "Season days",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "season-days",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
+  "recipeCss": ":root{--background:#0e3b2e;--surface:#174c3c;--text:#fff8e8;--accent:#ffb4a2;--secondary:#f2c14e;--ink:#17251f;--muted:#d8e4d9;--field:#fffaf0;--line:#9ab9a8;--content:1200px;--reading:72ch;--radius:22px;--space-related:12px;--space-group:28px;--space-section:96px}*{box-sizing:border-box}html{background:var(--background);color-scheme:dark;scroll-behavior:smooth}body{margin:0;background:var(--background);color:var(--text);font:17px/1.6 \"Nunito Sans\",Arial,sans-serif}h1,h2,h3,.lead{text-wrap:balance}h1,h2,h3,.brand{font-family:Lora,Georgia,serif;font-weight:600;line-height:1.12;letter-spacing:-.02em}h1{font-size:clamp(38px,4vw,58px)}h2{font-size:clamp(31px,3vw,42px)}h3{font-size:23px}.brand{font-size:23px}p,li,figcaption{text-wrap:pretty}p{max-width:var(--reading)}a{color:inherit;text-underline-offset:4px}button,input,select,textarea{font:inherit;min-height:48px}button{cursor:pointer;border-radius:12px;padding:12px 18px;font-weight:800}button:hover{transform:translateY(-2px)}button:active{transform:translateY(1px)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--secondary);outline-offset:3px}input,select,textarea{border:2px solid var(--line);border-radius:12px;background:var(--field);color:var(--ink);padding:12px 14px}input:hover,select:hover,textarea:hover{border-color:var(--accent)}input::placeholder,textarea::placeholder{color:#58675f}.container{max-width:var(--content);margin-inline:auto;padding-inline:clamp(16px,4vw,32px)}.reading{max-width:var(--reading);margin-inline:auto}.primary{border:0;background:var(--accent);color:var(--ink);min-height:56px}.primary:hover{background:#ffc9bc}.primary:active{background:#e99b89}.primary[aria-disabled=true],.primary:disabled{background:#a8c1b2;color:#31483d;cursor:not-allowed;transform:none}.secondary{background:var(--field);color:var(--ink);border:2px solid var(--line);min-height:46px}.secondary:hover{background:var(--secondary)}.secondary:active{background:#d7a834}.style{min-height:52px;border:2px solid var(--line);background:var(--field);color:var(--ink)}.style:hover{background:#ffffff;border-color:var(--accent)}.style[aria-pressed=true]{border:3px solid var(--accent);background:#ffe6df}.style:active{background:#ffd2c7}.door{border:0;border-radius:7px;background:#a9433d;color:var(--text);transform-origin:left center}.door:hover{outline:3px solid var(--accent)}.door:active{background:#84352f}.door.green{background:#23624c}.door.green:active{background:#174c3c}.door.gold{background:#d99b32;color:var(--ink)}.door.gold:active{background:#b57b22}.door[aria-expanded=true]{transform:perspective(240px) rotateY(-24deg)}.credentials,.linktext{overflow-wrap:anywhere;max-width:100%}.field-error,input[aria-invalid=true]{border:2px solid #ff9e95}.error-message{color:#ffd0cb;font-size:14px}.toast{color:var(--secondary)}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:14px 12px;border-bottom:2px solid var(--line)}figure{margin:0}img{display:block;max-width:100%;height:auto}@media(max-width:900px){body{font-size:16px}.reading{margin-inline:0}h1{font-size:38px}h2{font-size:31px}table.cards,table.cards tbody,table.cards tr,table.cards td{display:block;width:100%}table.cards thead{position:absolute;clip:rect(0 0 0 0)}table.cards tr{margin-bottom:20px}table.cards td{display:grid;grid-template-columns:minmax(110px,.8fr) 1fr;gap:12px;border-bottom:0}table.cards td::before{content:attr(data-label);font-weight:700}}@media(max-width:430px){header{height:52px}.brand{font-size:17px}.hero{padding:6px 0 8px}.hero h1{font-size:32px;line-height:1;margin-bottom:6px}.hero .lede{font-size:16px;line-height:1.4}.tool{margin-top:8px;padding:14px}.toolhead{margin-bottom:8px}.toolhead h2{font-size:23px;line-height:1.1}.toolhead .mini{display:none}.label{font-size:14px;line-height:20px;margin-bottom:6px}.fields{gap:12px}.style{font-size:14px;min-height:48px}.primary{margin-top:14px}.resulttop{grid-template-columns:1fr}.linkrow{flex-wrap:wrap}.linktext{flex-basis:100%}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.door[aria-expanded=true],button{transform:none}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+    "executableCapabilityIds": [
+      "create-calendar",
+      "friend-note",
+      "daily-doors",
+      "reciprocity-manage",
+      "open-calendar-code",
+      "contact-message"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap"
+  ],
+  "ogImage": "/images/paper-doors-hero.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+    {
+      "title": "Calendar",
+      "links": [
+        {
+          "label": "Make a calendar",
+          "href": "/"
+        },
+        {
+          "label": "Enter a code",
+          "href": "/code/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Extras",
+      "links": [
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        },
+        {
+          "label": "Refund policy",
+          "href": "/refund-policy/"
+        }
+      ]
+    },
+    {
+      "title": "Trust",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Advent with Friends is an independent site run by its owner. It is not affiliated with, sponsored by, or endorsed by any other website or app, whatever the similarity in names."
+}

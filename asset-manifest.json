@@ -1,0 +1,21 @@
+{
+  "available": [
+    "/images/code-door-entry.png",
+    "/images/code-story-paper.png",
+    "/images/contact-open-door.png",
+    "/images/golden-paper-calendar.png",
+    "/images/organizer-paper-doors.png",
+    "/images/paper-door-history.png",
+    "/images/paper-doors-hero.png",
+    "/images/vision-manifest.json",
+    "/images/entities/note-length.svg",
+    "/images/entities/notes-per-friend.svg",
+    "/images/entities/writers-per-door.svg",
+    "/images/entities/styled-notes.svg",
+    "/images/entities/premium-wraps.svg",
+    "/images/entities/upgraded-calendars.svg",
+    "/images/entities/styled-doors.svg",
+    "/images/entities/season-days.svg"
+  ],
+  "missing": []
+}

@@ -1,0 +1,91 @@
+{
+  "title": "Advent with Friends Terms of Use",
+  "description": "The rules for using Advent with Friends: a free shared advent calendar, optional one-time extras, fair-use rules for notes, and the site's independence.",
+  "h1": "Terms of use",
+  "heroText": "The plain-words rules for using Advent with Friends. The site is independent, run by its owner, and not affiliated with any other advent-calendar product or brand.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "the-service",
+      "title": "The service",
+      "body": "What the site provides, and what it costs.",
+      "items": [
+        {
+          "title": "A shared advent calendar",
+          "body": "An owner creates a calendar, friends fill its doors with notes, and doors open day by day through December."
+        },
+        {
+          "title": "Free at its core",
+          "body": "Making, sharing and filling a calendar is free. Optional extras for owners are listed on the [pricing page](/pricing/)."
+        }
+      ]
+    },
+    {
+      "id": "fair-use",
+      "title": "Fair use",
+      "body": "Three rules keep the calendars worth opening.",
+      "items": [
+        {
+          "title": "Write what you'd be happy to receive",
+          "body": "Notes must be lawful. No harassment, hate, threats, or content that infringes someone else's rights."
+        },
+        {
+          "title": "Don't break the doors",
+          "body": "No probing, scraping, or disrupting the service, and no using it to send spam."
+        },
+        {
+          "title": "The owner controls the calendar",
+          "body": "Whoever made a calendar can delete it and every note in it, with the manage password."
+        }
+      ]
+    },
+    {
+      "id": "paid-extras",
+      "title": "Paid extras",
+      "body": "The extras are virtual items, and the rules for them are short.",
+      "items": [
+        {
+          "title": "One-time virtual items",
+          "body": "Each extra is a one-time purchase with no cash value, non-transferable, tied to the calendar it was bought for."
+        },
+        {
+          "title": "The price before you pay",
+          "body": "The price is always shown before payment, and checkout runs through the payment provider under its own terms."
+        },
+        {
+          "title": "Refunds",
+          "body": "When an extra can be refunded is set out in the [refund policy](/refund-policy/)."
+        }
+      ]
+    },
+    {
+      "id": "no-warranty",
+      "title": "No warranty",
+      "body": "The service is provided as is, without warranties of any kind. To the extent the law allows, liability is limited to what you paid the site."
+    },
+    {
+      "id": "changes-to-these-terms",
+      "title": "Changes to these terms",
+      "body": "The current version is always on this page, last updated December 2, 2026. Questions go through the [contact page](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Advent with Friends Terms of Use",
+    "author": {
+      "@type": "Organization",
+      "name": "Advent with Friends"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Advent with Friends"
+    },
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://site.example/terms/"
+    }
+  }
+}

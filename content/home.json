@@ -1,0 +1,424 @@
+{
+  "title": "Advent with Friends – Free Shared Advent Calendar for Your Group Chat",
+  "description": "Advent with Friends is a free shared advent calendar for your group chat: one link, 24 doors, secret notes from friends, one door opened a day in December.",
+  "h1": "Advent with Friends: a shared advent calendar for your group chat",
+  "heroText": "Advent with Friends is a free shared advent calendar for your group chat. Make a calendar of 24 doors in about a minute, send one link to the chat, and friends fill the doors with secret notes while you open one door a day from December 1 to Christmas Eve. No app to install, no sign-up. The chat you already have is the whole setup.",
+  "ctas": [
+    {
+      "label": "Make my calendar",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Open a calendar with a code",
+      "href": "/code/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "Four steps stand between you and a calendar full of notes, and only the first one is yours.",
+      "steps": [
+        {
+          "title": "Make your calendar",
+          "body": "Type your first name and pick one of the door styles. That is the entire form. Your calendar appears at once, numbered and ready to share, together with a saveable story picture you can post anywhere. There is nothing to configure first and nothing extra to unlock later, because every calendar starts complete."
+        },
+        {
+          "title": "Drop it in the group chat",
+          "body": "Paste the link where your friends already talk, in the same thread as the memes and the dinner plans. Everyone who taps it lands on your calendar in their browser and sees the doors waiting to be filled. Nobody is invited one by one and nobody waits for approval. The chat itself is the invite list, and the link works for everyone in it at once."
+        },
+        {
+          "title": "Friends fill a door",
+          "body": "A friend picks any empty door, and the next empty one is already selected so choosing takes no thought. They pick a sticker, write a note, then sign it with their name or stay anonymous. Once sealed, the note disappears from view and stays hidden until its own day comes, so the whole season keeps its surprises intact."
+        },
+        {
+          "title": "Watch the doors fill",
+          "body": "Between openings you can look at your calendar any time and see which doors friends have sealed and which still wait. The progress is yours to follow from the first day to the last, and a nearly full calendar is a fine thing to show off in the chat."
+        },
+        {
+          "title": "Open a door every day",
+          "body": "Through the season, the door whose number matches the date opens on your local clock. Your timezone sets the moment, so the reveal never arrives early and never slips a day. Behind the door is one friend's note, shown with its sticker and its signature if there is one. You can then send a thank-you note straight back to the writer, a small reply that tells them their words landed."
+        }
+      ]
+    },
+    {
+      "id": "what-is",
+      "title": "What is an advent calendar?",
+      "body": "An advent calendar is a Christmas countdown with doors: one numbered door for each day of the season, opened in turn as the days tick down. It is an old custom, and the [history of the advent calendar](https://en.wikipedia.org/wiki/Advent_calendar) on Wikipedia traces it in detail.",
+      "items": [
+        {
+          "title": "German roots",
+          "body": "The tradition was first used by German Lutherans in the 19th and 20th centuries, and has since spread to other denominations."
+        },
+        {
+          "title": "Behind every door",
+          "body": "Classic calendars hide small surprises: a picture, a poem, a piece of a story, sometimes chocolate or a tiny gift. Half the fun is that each morning holds something different from the day before."
+        },
+        {
+          "title": "A craft that never left",
+          "body": "Printed calendars became beloved enough that some artists spent whole careers on them. Between 1954 and 1976, Gudrun Keussen was the main designer behind around thirty calendars full of small, detailed scenes."
+        },
+        {
+          "title": "From paper to pixels",
+          "body": "Over the years the calendar took many forms, from a simple paper card with flaps to fabric pockets on a background scene and painted wooden boxes, and shared online calendars now let a whole circle of friends count the season down together."
+        },
+        {
+          "title": "The friend-made version",
+          "body": "Advent with Friends keeps the countdown and changes what hides behind the doors. Instead of chocolate from a factory, each door holds a secret note written by someone who knows you, which makes for a better surprise than any candy."
+        }
+      ]
+    },
+    {
+      "id": "made-for-group-chats",
+      "title": "Made for the way your chat already works",
+      "body": "Nothing here asks your friends to change a single habit. The calendar lives in the same place as the conversation, and joining it is the tap itself.",
+      "items": [
+        {
+          "title": "One tap from the chat",
+          "body": "A friend taps the link between messages and is looking at your doors moments later, on whatever phone they happen to carry. The tap is the whole joining process, start to finish."
+        },
+        {
+          "title": "Everyone writes when it suits them",
+          "body": "One friend writes at lunch, another at midnight, a third on the bus. Doors wait patiently, so even a slow week in the chat can still end with every door filled and sealed."
+        },
+        {
+          "title": "Far apart still counts",
+          "body": "Friends in other cities and other timezones join exactly the same way. The calendar does not care where the chat lives, only that the doors get filled."
+        },
+        {
+          "title": "No scoreboard, no reminders",
+          "body": "The calendar keeps no leaderboard and sends no nagging notifications. Doors simply fill as people get to them. The season has a rhythm of its own, and the chat supplies all the energy it needs."
+        }
+      ]
+    },
+    {
+      "id": "free-calendar",
+      "title": "What the free calendar includes",
+      "body": "The free allowances are set so that a real group chat never bumps into them.",
+      "items": [
+        {
+          "title": "Why limits at all",
+          "body": "The caps keep the season balanced. Every day gets filled, every writer gets read, and no single person can paper over the whole calendar, while the friend who always has more to say still has room."
+        },
+        {
+          "title": "No card, no trial",
+          "body": "You never enter a payment card or start a trial to make a calendar. You make it, and it exists, for the whole season."
+        }
+      ],
+      "table": {
+        "caption": "Free allowances per calendar",
+        "columns": [
+          "Allowance",
+          "The number",
+          "What that means"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Note length",
+              "Up to 400 characters",
+              "Room for a story with a beginning and an end, not just a one-liner"
+            ],
+            "recordKey": "note-length",
+            "observedAt": "2026-12-02T15:20:01.306Z"
+          },
+          {
+            "cells": [
+              "Notes per friend",
+              "5 notes",
+              "Your most enthusiastic friend can write for five different days"
+            ],
+            "recordKey": "notes-per-friend",
+            "observedAt": "2026-12-02T15:20:01.306Z"
+          },
+          {
+            "cells": [
+              "Writers per door",
+              "3 friends",
+              "Several people can share the same day, so a door can hold a chorus"
+            ],
+            "recordKey": "writers-per-door",
+            "observedAt": "2026-12-02T15:20:01.306Z"
+          }
+        ],
+        "lastCheckedAt": "2026-12-02T15:20:01.306Z"
+      }
+    },
+    {
+      "id": "calendar-code",
+      "title": "The calendar code and the story picture",
+      "body": "Alongside the link, every Advent with Friends calendar gets a short calendar code, a few easy characters that stand in for the whole address.",
+      "items": [
+        {
+          "title": "Why a code helps",
+          "body": "Links sink under memes by lunchtime. A code survives the scroll: you can say it out loud across a dinner table, write it on a whiteboard, or type it in whenever a link refuses to paste."
+        },
+        {
+          "title": "The story picture carries it",
+          "body": "The story picture you save at creation prints the code right on it, laid out for sharing. Post it in the chat or on a story, and anyone who sees it can join straight from that picture."
+        },
+        {
+          "title": "Where the code goes",
+          "body": "Anyone holding the code can open the calendar by typing it into the [enter a calendar code](/code/) page. Nobody has to dig back through three days of messages to find the original link."
+        },
+        {
+          "title": "Link and code, both yours",
+          "body": "The link and the code open the same calendar, so use whichever fits the moment: a quick tap in the chat, or a code read aloud across a room."
+        }
+      ]
+    },
+    {
+      "id": "friends-start-their-own",
+      "title": "Every friend can start their own",
+      "body": "The best calendars recruit their own organizers. Writing a note tends to give people ideas, and this one is ready for that.",
+      "items": [
+        {
+          "title": "One tap after sealing",
+          "body": "Right after a friend seals a note, they are offered a calendar of their own in the same tap. No detour and no searching: the offer appears at the exact moment the idea is freshest."
+        },
+        {
+          "title": "A message already written",
+          "body": "The new calendar comes with a pre-written message ready to send back to the chat. The friend who just wrote to you can invite everyone in seconds, and another calendar starts filling somewhere else."
+        }
+      ]
+    },
+    {
+      "id": "note-ideas",
+      "title": "What friends write behind the doors",
+      "body": "A good door note is specific. It names a moment, a joke, or a plan, something only your chat would understand. Steal any of these.",
+      "items": [
+        {
+          "title": "A memory from the year",
+          "body": "The night the tent collapsed, the birthday cake that burned, the exam you all survived, retold in a few lines for exactly the right audience."
+        },
+        {
+          "title": "An inside joke, written down",
+          "body": "The phrase that means nothing to anyone else, preserved behind a door where it belongs."
+        },
+        {
+          "title": "A prediction for next year",
+          "body": "Where everyone will be, what they will be doing, who will still be late. Seal it now and check it when the season comes round again."
+        },
+        {
+          "title": "A recommendation",
+          "body": "A song, a show, a recipe, a walk worth taking. Something for them to try before the doors run out."
+        },
+        {
+          "title": "A specific thank-you",
+          "body": "Not thanks for everything. Thanks for the 2 a.m. ride, the borrowed notes, the couch when the heating broke."
+        },
+        {
+          "title": "A tiny challenge",
+          "body": "Send a photo of your decorations, wear the silly sweater on the fifteenth, call someone you miss."
+        },
+        {
+          "title": "A plan for January",
+          "body": "The trip, the dinner, the revival of an old tradition. Give them something to look forward to once the season ends."
+        },
+        {
+          "title": "A compliment with a reason",
+          "body": "Not you are great, but the specific thing they did that you still think about. Those are the notes people keep."
+        },
+        {
+          "title": "The year in three emojis",
+          "body": "A tiny puzzle for the chat to decode together, and a surprisingly hard one to write."
+        },
+        {
+          "title": "A quote the chat lives by",
+          "body": "The line somebody said once that never stopped being funny. Doors are where such things belong."
+        }
+      ]
+    },
+    {
+      "id": "who-its-for",
+      "title": "Who makes one",
+      "body": "The classic is a friend group in a busy chat, but the calendar fits anywhere people count down together.",
+      "items": [
+        {
+          "title": "Friend groups",
+          "body": "The chat that never sleeps gets a daily ritual: one door, one note, and one more reason to message back the same evening."
+        },
+        {
+          "title": "Long-distance couples",
+          "body": "When you cannot be in the same room until the holidays, a door a day keeps the countdown shared and the conversation going."
+        },
+        {
+          "title": "Families",
+          "body": "Cousins, siblings, grandparents. Everyone writes a note or two, and the day's door becomes a small family event worth gathering for."
+        },
+        {
+          "title": "Coworkers",
+          "body": "The work chat can count down to the break too, one appreciation note at a time, right up to the last working day before the holidays."
+        },
+        {
+          "title": "Roommates and classmates",
+          "body": "The people you see every day still like surprises. A shared countdown turns an ordinary December into a running joke with a date on it."
+        }
+      ]
+    },
+    {
+      "id": "why-a-friends-calendar",
+      "title": "Why a calendar written by friends",
+      "body": "A shop-bought calendar counts the same days for everyone who buys it. A calendar your friends write counts down your year, your jokes, your people.",
+      "items": [
+        {
+          "title": "The surprise knows you",
+          "body": "Chocolate tastes the same for everybody. A note from your best friend could only ever have been written for you, and you can tell."
+        },
+        {
+          "title": "A season of reasons to reply",
+          "body": "Each door is a small event in the chat: something to react to, to guess the author of, to talk over together before the next one opens."
+        },
+        {
+          "title": "No two alike",
+          "body": "The doors hold whatever your friends bring, so every calendar ends up reading like the group that filled it. Nobody else's looks the same."
+        }
+      ]
+    },
+    {
+      "id": "organizer-tips",
+      "title": "Tips from one organizer to another",
+      "body": "A little hosting goes a long way. These habits keep a calendar full from the first door to the last.",
+      "items": [
+        {
+          "title": "Post the link twice",
+          "body": "Once at the start, once a few days later. Chats move fast, and the friend who missed it the first time is often the one who writes the best notes."
+        },
+        {
+          "title": "Show the story picture again mid-season",
+          "body": "A fresh post of the picture reminds stragglers that empty doors remain, and the code printed on it lets latecomers join without having to ask for anything."
+        },
+        {
+          "title": "Open at a set moment",
+          "body": "Morning coffee, the commute, right before sleep. A fixed daily moment turns the reveal into an appointment the whole chat can gather around."
+        },
+        {
+          "title": "Agree on a theme",
+          "body": "Some chats write memories, others write dares or predictions. A loose theme makes the notes better without making them feel like homework."
+        },
+        {
+          "title": "Start before the season",
+          "body": "You can make the calendar in November and share it early, so the doors begin filling before the first one is due to open."
+        }
+      ]
+    },
+    {
+      "id": "owner-controls",
+      "title": "You stay in charge of your calendar",
+      "body": "The organizer holds one quiet power: a manage password, shown at creation, that controls the whole calendar.",
+      "items": [
+        {
+          "title": "Delete everything, really",
+          "body": "The manage password removes the calendar and every note inside it, for everyone, for good. Keep it somewhere safe. It is the only key, and it is never posted anywhere."
+        },
+        {
+          "title": "What we store",
+          "body": "A calendar runs on very little. The [privacy policy](/privacy/) lists exactly what is kept and why, and it is short enough to actually read."
+        },
+        {
+          "title": "Questions and odd results",
+          "body": "If a door misbehaves or a note looks wrong, [message us](/contact/) with what you made and what you expected. A real person reads every message that arrives."
+        }
+      ]
+    },
+    {
+      "id": "make-your-calendar",
+      "title": "Make your calendar",
+      "body": "The doors are ready when you are. **Make my calendar**"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can we start after December 1?",
+      "answer": "Yes. You can make a calendar on any day of the season. Friends fill the doors whose days have already passed, and each of those opens as soon as it is sealed, so a calendar started late catches up at once instead of making anyone wait. From there it continues door by door with the rest."
+    },
+    {
+      "question": "Are there paid extras?",
+      "answer": "Yes, and they are decoration only: wrap a single note in a fancier style, or turn the whole calendar gold for the season. Each extra is a one-time purchase, there is no subscription, and paying never changes how writing or opening works. The [pricing page](/pricing/) lists the current options."
+    },
+    {
+      "question": "Is Advent with Friends available in other languages?",
+      "answer": "This season the site itself is in English only. The calendars travel anywhere, though: friends can open one from any country, and notes can be written in whatever language your chat actually speaks."
+    },
+    {
+      "question": "Is Advent with Friends connected to other advent calendar sites?",
+      "answer": "No. Advent with Friends is an independent site run by its owner. It is not affiliated with, sponsored by, or endorsed by any other website or app, whatever the similarity in names."
+    },
+    {
+      "question": "What happens after December 24?",
+      "answer": "The season ends, but the calendar does not vanish. Doors stay open after the 24th, so you can reread every note whenever you like, and the story picture you saved still opens the calendar when you want to look back."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://site.example/#app",
+        "name": "Advent with Friends",
+        "url": "https://site.example/",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "Any web browser",
+        "description": "A free shared advent calendar for group chats: friends fill 24 doors with secret notes and one door opens each day of the season.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "author": {
+          "@type": "Organization",
+          "name": "Advent with Friends",
+          "url": "https://site.example/"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can we start after December 1?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can make a calendar on any day of the season. Friends fill the doors whose days have already passed, and each of those opens as soon as it is sealed, so a calendar started late catches up at once. From there it continues door by door with the rest."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are there paid extras?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, and they are decoration only: wrap a single note in a fancier style, or turn the whole calendar gold for the season. Each extra is a one-time purchase, there is no subscription, and paying never changes how writing or opening works."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Advent with Friends available in other languages?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This season the site itself is in English only. The calendars travel anywhere, though: friends can open one from any country, and notes can be written in whatever language your chat actually speaks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Advent with Friends connected to other advent calendar sites?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Advent with Friends is an independent site run by its owner. It is not affiliated with, sponsored by, or endorsed by any other website or app, whatever the similarity in names."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens after December 24?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The season ends, but the calendar does not vanish. Doors stay open after the 24th, so you can reread every note whenever you like, and the story picture you saved still opens the calendar when you want to look back."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

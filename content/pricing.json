@@ -1,0 +1,221 @@
+{
+  "title": "Advent with Friends Pricing – Free & One-Time Extras",
+  "description": "Advent with Friends pricing: the calendar is free; extras (Door Wrap, Golden Calendar, Festive Bundle) are one-time payments from $2.99. No subscription.",
+  "h1": "Advent with Friends pricing",
+  "heroText": "The calendar itself is free: making it, sharing it, opening doors. The extras below are for the owner who wants to dress it up: a styled note, a golden shine, or the full festive set.",
+  "ctas": [
+    {
+      "label": "Make a free calendar",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "The extras",
+      "body": "Secure checkout. Prices are in US dollars.",
+      "items": [
+        {
+          "title": "Door Wrap",
+          "body": "$2.99 once. For the note that should arrive dressed: a styled note plus premium wraps, ready the moment you send."
+        },
+        {
+          "title": "Golden Calendar",
+          "body": "$6.99 once. For the owner who wants every door to shine: a whole calendar turned gold for the season."
+        },
+        {
+          "title": "Festive Bundle",
+          "body": "$9.99 once. The complete set: the golden calendar plus styled doors, in one purchase."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What each extra adds",
+      "body": "The three extras side by side, so you can see what each puts on your calendar.",
+      "table": {
+        "caption": "What each extra includes",
+        "columns": [
+          "Feature",
+          "Door Wrap",
+          "Golden Calendar",
+          "Festive Bundle"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Styled notes",
+              "1",
+              "—",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "styled-notes",
+            "observedAt": "2026-12-02"
+          },
+          {
+            "cells": [
+              "Premium wraps",
+              "4",
+              "—",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "premium-wraps",
+            "observedAt": "2026-12-02"
+          },
+          {
+            "cells": [
+              "Upgraded calendars",
+              "—",
+              "1",
+              "1"
+            ],
+            "status": "working",
+            "recordKey": "upgraded-calendars",
+            "observedAt": "2026-12-02"
+          },
+          {
+            "cells": [
+              "Styled doors",
+              "—",
+              "—",
+              "24"
+            ],
+            "status": "working",
+            "recordKey": "styled-doors",
+            "observedAt": "2026-12-02"
+          },
+          {
+            "cells": [
+              "Season days",
+              "—",
+              "24",
+              "24"
+            ],
+            "status": "working",
+            "recordKey": "season-days",
+            "observedAt": "2026-12-02"
+          }
+        ],
+        "lastCheckedAt": "2026-12-02"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Pricing questions",
+      "body": "Billing, cancelling and refunds, in short."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is it a subscription?",
+      "answer": "No. Every extra is a one-time payment: you pay once and it stays on your calendar for the whole season. Nothing renews, so there is nothing to cancel."
+    },
+    {
+      "question": "How do I pay for an extra?",
+      "answer": "By card, as a guest, with no account and no sign-up. The checkout opens from this page, and the price is shown on the button before you pay."
+    },
+    {
+      "question": "What if an extra doesn't unlock or stops working?",
+      "answer": "Write through the [contact page](/contact/) within 14 days of purchase and say what you bought and when. It will be fixed or refunded to the original payment method; the [refund policy](/refund-policy/) has the details."
+    },
+    {
+      "question": "Do friends pay to fill a door?",
+      "answer": "No. Filling doors is free for everyone who opens the calendar. Extras are the owner's choice, and the calendar works fully without them."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "Advent with Friends Pricing – Free & One-Time Extras",
+        "url": "https://site.example/pricing/"
+      },
+      {
+        "@type": "Product",
+        "name": "Door Wrap",
+        "description": "A styled note and four premium wraps for the doors of a shared advent calendar.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Advent with Friends"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "2.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        }
+      },
+      {
+        "@type": "Product",
+        "name": "Golden Calendar",
+        "description": "One calendar upgraded to gold for all 24 season days.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Advent with Friends"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "6.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        }
+      },
+      {
+        "@type": "Product",
+        "name": "Festive Bundle",
+        "description": "One upgraded calendar, 24 styled doors and all 24 season days, in one purchase.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Advent with Friends"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "9.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is it a subscription?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Every extra is a one-time payment: you pay once and it stays on your calendar for the whole season. Nothing renews, so there is nothing to cancel."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I pay for an extra?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "By card, as a guest, with no account and no sign-up. The checkout opens from this page, and the price is shown on the button before you pay."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if an extra doesn't unlock or stops working?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Write through the contact page within 14 days of purchase and say what you bought and when. It will be fixed or refunded to the original payment method; the refund policy has the details."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do friends pay to fill a door?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Filling doors is free for everyone who opens the calendar. Extras are the owner's choice, and the calendar works fully without them."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "title": "Contact Advent with Friends",
+  "description": "Contact Advent with Friends about a calendar that looks wrong, a paid extra, a refund or your data: write through the form on this page; here's what to include.",
+  "h1": "Contact Advent with Friends",
+  "heroText": "Advent with Friends is an independent site run by its owner, and the form on this page reaches the owner directly. Say what happened and what you expected. When your message concerns a specific calendar, include its link or code.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "The more of these details you include, the sooner you get a useful answer; replies come from the owner.",
+      "items": [
+        {
+          "title": "A calendar that looks wrong",
+          "body": "A door, note or opening that behaved oddly: include the calendar link or code, what you did, and what you expected to see."
+        },
+        {
+          "title": "A paid extra or billing question",
+          "body": "Name the extra (Door Wrap, Golden Calendar or Festive Bundle), when you bought it, and the calendar it was for. Refund terms live in the [refund policy](/refund-policy/)."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "For your own note, send the calendar link or code and the door number. What the site holds is in the [privacy policy](/privacy/)."
+        },
+        {
+          "title": "An idea or something missing",
+          "body": "Tell us what you were trying to do. A seasonal tool grows by suggestion, and every message is read."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help-with",
+      "title": "What this site cannot do",
+      "body": "A few things are out of reach, so you know before you write.",
+      "items": [
+        {
+          "title": "Open a sealed note early",
+          "body": "Notes stay hidden until their December day; nobody can read them sooner, and support cannot either."
+        },
+        {
+          "title": "Find a calendar without its link or code",
+          "body": "There are no accounts to look you up by. Keep the link, the code and the manage password somewhere safe."
+        },
+        {
+          "title": "Bring back a deleted calendar",
+          "body": "Deleting a calendar removes every note in it. If that already happened, the notes are gone."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact Advent with Friends",
+    "author": {
+      "@type": "Organization",
+      "name": "Advent with Friends"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Advent with Friends"
+    },
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://site.example/contact/"
+    }
+  }
+}

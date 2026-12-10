@@ -1,0 +1,121 @@
+{
+  "title": "Advent with Friends Privacy Policy",
+  "description": "What Advent with Friends collects to run your shared advent calendar (first name, notes, the manage password): why it is kept, and how it is deleted.",
+  "h1": "Privacy policy",
+  "heroText": "Advent with Friends is an independent site run by its owner. This policy lists what the site collects to run your calendar, why it is kept, and how it is deleted, in plain words.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-the-site-collects",
+      "title": "What the site collects",
+      "body": "Only what a shared calendar needs to exist.",
+      "items": [
+        {
+          "title": "Calendar details",
+          "body": "The owner's first name and the style they pick, used to build and label the calendar."
+        },
+        {
+          "title": "Notes and signatures",
+          "body": "The notes friends seal behind doors, up to 400 characters each, with an optional name, or nothing when sent anonymously."
+        },
+        {
+          "title": "The manage password",
+          "body": "Chosen when the calendar is made, so the site can tell the owner from a stranger when someone asks to delete it."
+        },
+        {
+          "title": "A timezone",
+          "body": "The calendar's timezone, so doors open on the right day from December 1."
+        },
+        {
+          "title": "Payment details: none",
+          "body": "Paid extras go through the checkout provider; your card number never reaches this site."
+        }
+      ]
+    },
+    {
+      "id": "how-it-is-used",
+      "title": "How it is used",
+      "body": "For the calendar, and nothing else.",
+      "items": [
+        {
+          "title": "Running the calendar",
+          "body": "Doors open one per day on their December day, notes appear when their door opens, and thank-you replies reach the friends who wrote them."
+        },
+        {
+          "title": "Delivering extras",
+          "body": "A bought extra is attached to its calendar so it works all season."
+        },
+        {
+          "title": "Never sold",
+          "body": "Personal data is not sold, rented or shared with advertisers."
+        }
+      ]
+    },
+    {
+      "id": "keeping-and-deletion",
+      "title": "Keeping and deletion",
+      "body": "A calendar lives until its owner deletes it.",
+      "items": [
+        {
+          "title": "Kept through the season",
+          "body": "Calendars and their notes stay readable after December 24, so nobody loses the season's messages."
+        },
+        {
+          "title": "Deleted as one",
+          "body": "The owner can delete the whole calendar, every note with it, at any time, with the manage password."
+        },
+        {
+          "title": "Ask from the outside",
+          "body": "Anyone can ask about a calendar's data through the [contact page](/contact/); include the calendar link or code."
+        }
+      ]
+    },
+    {
+      "id": "your-rights",
+      "title": "Your rights",
+      "body": "Privacy law gives you rights over your data; here is how they map to this site.",
+      "items": [
+        {
+          "title": "Access, correction, deletion",
+          "body": "Ask what a calendar holds about you, have it corrected, or have it deleted; the contact page reaches the owner."
+        },
+        {
+          "title": "Where the law says more",
+          "body": "European visitors hold these rights under the GDPR, explained by the [European Commission](https://commission.europa.eu/law/law-topic/data-protection_en)."
+        },
+        {
+          "title": "Children",
+          "body": "The site is not directed at children under 13 and does not knowingly collect their data; see the [FTC's children's privacy guidance](https://www.ftc.gov/business-guidance/privacy-security/childrens-privacy)."
+        },
+        {
+          "title": "Changes",
+          "body": "Last updated December 2, 2026. Material changes are posted on this page; the [terms of use](/terms/) govern the service itself."
+        }
+      ]
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Files processed in the cloud are uploaded to the operator's own storage. The switch beside the upload control is on by default: while it is on, a file is kept for at most 30 days, used only to test and improve this tool's quality, shared with no one else, and then deleted automatically with the deletion checked; with it off, the file is deleted as soon as the job finishes. Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Advent with Friends Privacy Policy",
+    "author": {
+      "@type": "Organization",
+      "name": "Advent with Friends"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Advent with Friends"
+    },
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://site.example/privacy/"
+    }
+  }
+}

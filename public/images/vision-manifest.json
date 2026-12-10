@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-03T02:28:55.761Z",
+  "assets": {
+    "/images/code-door-entry.png": {
+      "path": "/images/code-door-entry.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#171916",
+        "#252828",
+        "#b86953",
+        "#ab342c",
+        "#a77667"
+      ],
+      "contentDescription": "Still life of red and black notebooks, pens, ink bottles, and a peach card with handwritten Happy New Year 2021 text on a beige surface.",
+      "subjectTags": [
+        "new year card",
+        "handwritten note",
+        "notebooks",
+        "pens",
+        "ink bottles",
+        "desk"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 86,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-03T02:28:55.761Z",
+      "sourceEtag": "8e7c1574744c715e545df7e263a302f5"
+    },
+    "/images/code-story-paper.png": {
+      "path": "/images/code-story-paper.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#c58338",
+        "#523426",
+        "#6b4527",
+        "#c5832e",
+        "#c48a49"
+      ],
+      "contentDescription": "Two hands holding a black smartphone displaying a messaging app chat with an on-screen keyboard, wooden table blurred in the background.",
+      "subjectTags": [
+        "smartphone",
+        "messaging app",
+        "hands",
+        "typing",
+        "mobile phone",
+        "chat"
+      ],
+      "composition": "full-scene",
+      "textDensity": "heavy",
+      "qualityScore": 78,
+      "suitableRoles": [
+        "section-media"
+      ],
+      "usage": "reference-only",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-03T02:27:31.942Z",
+      "sourceEtag": "9d39dc9c990a58fd3b2c812afea2d878"
+    },
+    "/images/contact-open-door.png": {
+      "path": "/images/contact-open-door.png",
+      "width": 1880,
+      "height": 1143,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#3b332c",
+        "#c97a55",
+        "#844a38",
+        "#372e29",
+        "#554539"
+      ],
+      "contentDescription": "Overhead photo of hands holding a red pen and writing a thank-you note on white paper at a dark table with another blank card nearby.",
+      "subjectTags": [
+        "hands",
+        "writing",
+        "thank you note",
+        "red pen",
+        "paper",
+        "table"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 82,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-03T02:28:55.761Z",
+      "sourceEtag": "94c4525fa7318567e9db233a86cf80e3"
+    },
+    "/images/golden-paper-calendar.png": {
+      "path": "/images/golden-paper-calendar.png",
+      "width": 1880,
+      "height": 1254,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#84460b",
+        "#714518",
+        "#954a01",
+        "#79532c",
+        "#8c561b"
+      ],
+      "contentDescription": "Close-up of crumpled metallic gold wrapping paper with visible texture folds and highlights; shallow depth of field with blurred background.",
+      "subjectTags": [
+        "gold paper",
+        "wrapping paper",
+        "texture",
+        "festive",
+        "craft materials"
+      ],
+      "composition": "texture",
+      "textDensity": "none",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "decorative-texture",
+        "atmospheric-background",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-03T02:27:31.942Z",
+      "sourceEtag": "74a1702e5fbd57f8071ca078b4d5550d"
+    },
+    "/images/organizer-paper-doors.png": {
+      "path": "/images/organizer-paper-doors.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#685449",
+        "#534b48",
+        "#595654",
+        "#788588",
+        "#97abb9"
+      ],
+      "contentDescription": "Person writing a message on a white card at a set table with plates, cutlery, an orange napkin, a wine glass, and greeting cards nearby.",
+      "subjectTags": [
+        "writing card",
+        "greeting card",
+        "table setting",
+        "pen",
+        "holiday notes",
+        "hands"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 80,
+      "suitableRoles": [
+        "section-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-03T02:27:31.942Z",
+      "sourceEtag": "3400fee1e71730f6dec82ff952290a1f"
+    },
+    "/images/paper-door-history.png": {
+      "path": "/images/paper-door-history.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#bbbab9",
+        "#5b4533",
+        "#796656",
+        "#977b67",
+        "#876e5a"
+      ],
+      "contentDescription": "Wall display of kraft paper gift bags arranged as an advent calendar, decorated with numbered tags, pine branches, stars, and holiday stickers.",
+      "subjectTags": [
+        "advent calendar",
+        "kraft paper",
+        "gift bags",
+        "christmas",
+        "numbered tags",
+        "handmade"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 82,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-03T02:27:31.942Z",
+      "sourceEtag": "40a81f1f5992a86169a94a06bfb932c5"
+    },
+    "/images/paper-doors-hero.png": {
+      "path": "/images/paper-doors-hero.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#c7b8b4",
+        "#d8cbca",
+        "#ece4e2",
+        "#7b6359",
+        "#89726a"
+      ],
+      "contentDescription": "Close-up of handmade fabric advent calendar pouches in brown, white, and dark tones hanging on strings with numbers, bells, and a green branch.",
+      "subjectTags": [
+        "advent calendar",
+        "fabric pouches",
+        "handmade",
+        "christmas",
+        "hanging decor",
+        "numbered bags"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-03T02:27:31.942Z",
+      "sourceEtag": "9bce05c26c26d29d377c2c9785078357"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-03T02:28:55.761Z"
+  }
+}

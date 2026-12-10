@@ -1,0 +1,1 @@
+import content from "@/content/privacy.json";import { LegalPage } from "./LegalPage";export default function PrivacyPage(){return <LegalPage content={content} path="/privacy/"/>}

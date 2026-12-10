@@ -1,0 +1,117 @@
+{
+  "title": "Advent Calendar Code – Open a Friend's Calendar | Advent with Friends",
+  "description": "Enter the short code from a friend's story picture to open their shared advent calendar: pick an empty door and seal a note. No sign-up, nothing to install.",
+  "h1": "Enter a calendar code",
+  "heroText": "A friend's calendar, opened by code: type the short code from their story picture or message and you land at their 24 doors, ready to fill one. No sign-up, nothing to install. The calendar opens right here.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "From code to calendar",
+      "body": "Got the code? Three steps and your note is on its way.",
+      "steps": [
+        {
+          "title": "Find the code",
+          "body": "It rides on the story picture your friend shared, or sits in their message. If they sent one link instead, just open it: no code needed."
+        },
+        {
+          "title": "Type it in",
+          "body": "Enter the code in the box on this page, the same code the story picture carries."
+        },
+        {
+          "title": "Land on the doors",
+          "body": "The calendar opens with the next empty door already picked for you. All that is left is your note."
+        }
+      ]
+    },
+    {
+      "id": "filling-a-door",
+      "title": "Fill a door",
+      "body": "Filling a door takes under a minute, and it costs nothing.",
+      "items": [
+        {
+          "title": "A sticker and a note",
+          "body": "Pick a sticker and seal a note of up to 400 characters, signed or anonymous."
+        },
+        {
+          "title": "Hidden until its day",
+          "body": "Your note stays secret until its December day, when the owner opens that door."
+        },
+        {
+          "title": "A Christmas countdown you write",
+          "body": "From December 1 the owner opens one door a day: a Christmas countdown your group writes together. Doors stay open after the 24th."
+        },
+        {
+          "title": "Then make your own",
+          "body": "After you seal a note you can [start your own calendar](/) in the same tap, with a pre-written message to send back."
+        }
+      ]
+    },
+    {
+      "id": "enter-your-code",
+      "title": "Have a code? Use it now",
+      "body": "The entry box is on this page: your friend's doors are waiting."
+    }
+  ],
+  "faq": [
+    {
+      "question": "I lost the code — can I still open the calendar?",
+      "answer": "Yes. Ask the friend who made it to send the story picture or the link again: the code on it opens the same calendar, no matter how often you have entered it before."
+    },
+    {
+      "question": "The code doesn't work — what should I check?",
+      "answer": "Type it exactly as it appears: each code opens one specific calendar, so one wrong character opens nothing. Still stuck? Ask the sender for a fresh picture, or [write to us](/contact/)."
+    },
+    {
+      "question": "How many doors can I fill in one calendar?",
+      "answer": "You can seal up to five notes in one friend's calendar, and up to three notes fit behind a single door. The other doors are for the rest of the group."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Advent with Friends",
+        "url": "https://site.example/code/",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "Web",
+        "description": "Open a friend's shared advent calendar with its short code, pick an empty door and seal a note for its December day.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "I lost the code — can I still open the calendar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Ask the friend who made it to send the story picture or the link again: the code on it opens the same calendar, no matter how often you have entered it before."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "The code doesn't work — what should I check?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Type it exactly as it appears: each code opens one specific calendar, so one wrong character opens nothing. Ask the sender for a fresh picture, or write to us through the contact page."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many doors can I fill in one calendar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can seal up to five notes in one friend's calendar, and up to three notes fit behind a single door. The other doors are for the rest of the group."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

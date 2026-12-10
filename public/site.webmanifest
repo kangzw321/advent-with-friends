@@ -1,0 +1,16 @@
+{
+  "name": "Advent with Friends",
+  "short_name": "Advent with Friends",
+  "description": "Create a free shared advent calendar for friends: send one link, they write secret notes behind 24 doors, you open one each day Dec 1–24. No app, no sign-up.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0e3b2e",
+  "theme_color": "#0e3b2e",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
